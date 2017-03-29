@@ -13,18 +13,18 @@ Bu kod ‘Bitki’ isimli "enum"daki sabitleri yani tanımlanan bitkileri ‘Bit
 
 Yazdığımız kodda sık kullandığımız ifadelere belirli numaralar vererek ihtiyaç duyduğumuzda çağırmak ya da veri kaydı sırasında uzun ifadeler yerine onu tanımlayan eden numarayı kaydetmek mantıklı bir davranış olacaktır. Kaydettiğimiz sayının tanımladığı ifadeyi "enum" yapısı kullanarak çağırabiliriz. Aşağıda belirtilen "enum" bu amaçla oluşturulmuştur.
 
-`        public enum Durumlar`
-        `{`
-            `[Description("Hurdaya Ayrıldı")]`
-            `hurdayaAyrildi = 10,`
-            `[Description("Bakım Yapılıyor")]`
-            `bakimYapiliyor = 15,`
-            `[Description("Tamir Ediliyor")]`
-            `tamirEdiliyor = 30,`
-            `[Description("Sorun Çözüldü")]`
-            `sorunCozuldu = 40,`
-            `[Description("Ürün Teslim Edildi")]`
-            `urunTeslimEdildi = 50`
-        `}`
+``        public enum Durumlar``
+        ``{``
+            ``[Description("Hurdaya Ayrıldı")]``
+            ``hurdayaAyrildi = 10,``
+            ``[Description("Bakım Yapılıyor")]``
+            ``bakimYapiliyor = 15,``
+            ``[Description("Tamir Ediliyor")]``
+            ``tamirEdiliyor = 30,``
+            ``[Description("Sorun Çözüldü")]``
+            ``sorunCozuldu = 40,``
+            ``[Description("Ürün Teslim Edildi")]``
+            ``urunTeslimEdildi = 50``
+        ``}``
 
 
