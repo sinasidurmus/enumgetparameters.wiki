@@ -108,7 +108,7 @@ Bahsettiğimiz metot olmasaydı aynı işi yapabilmek için aşağıdaki "if" ko
         {
             item.UrunDurumu = "Hurdaya Ayrıldı."
         }
-        if (item.UrunDurumu == "20")
+        else if (item.UrunDurumu == "20")
         {
             item.UrunDurumu = "Bakım Yapılıyor."
         }
