@@ -84,7 +84,7 @@ Veritabanımızda, "Durum" "enum"ındaki cümleler yerine bu cümleleri ifade ed
             }
     }
 
-Yukarıda oluşturduğumuz metodu aşağıdaki gibi çağırırız. Çağırdığımız "enum"daki tüm veriler durumlar değişkeninde doldurulur. Veritabanımızdan çektiğimiz her ürün için sayı halindeki UrunDurumu değişkenin içine "enum"ımızdaki cümleler atanır.
+Yukarıda oluşturduğumuz metodu aşağıdaki gibi çağırırız. Çağırdığımız "enum"daki tüm veriler durumlar değişkenine doldurulur. Veritabanımızdan çektiğimiz her ürün için sayı halindeki UrunDurumu değişkenin içine "enum"ımızdaki cümleler atanır.
 
     var durumlar = enumGetParameters.GetEnumFormattedNames<X.Data.XDatabase.Durum>();
 
