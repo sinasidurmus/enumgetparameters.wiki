@@ -3,10 +3,10 @@
 Enumaration ya da Enum, yazılımda kullanılacak değişkenlerin alabileceği değerlerin her zaman aynı olduğu durumlarda kullanılır. Yazılan kodun daha okunaklı ve düzenli olmasını sağlar. En genel haliyle "enum" yapısı aşağıdaki gibi ifade edilir:
 
 
-   public enum Bitki
-   {
-       Bugday = 1, Misir = 2, Arpa = 3, Aycicegi = 4, Mercimek = 5
-   }
+    public enum Bitki
+    {
+        Bugday = 1, Misir = 2, Arpa = 3, Aycicegi = 4, Mercimek = 5
+    }
 
     string[] Bitkiler = Enum.Getnames(typeof(Bitki));
 
