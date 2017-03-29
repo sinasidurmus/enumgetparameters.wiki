@@ -29,7 +29,7 @@ Yazdığımız kodda sık kullandığımız ifadelere belirli numaralar vererek 
             urunTeslimEdildi = 50
         }
 
-Veritabanımızda Durumlar "enum"ındaki cümleler yerine bu cümleleri ifade eden sayıları sakladığımızı ve bu sayıları kullanarak ürünlerimizin durumlarını bir tabloda göstereceğimizi düşünelim. Sayıları kullanarak ürün durumlarına ulaşabilmek için önerdiğimiz yapı aşağıda verilmiştir.
+Veritabanımızda, "Durum" "enum"ındaki cümleler yerine bu cümleleri ifade eden sayıları sakladığımızı ve bu sayıları kullanarak ürünlerimizin durumlarını bir tabloda göstereceğimizi düşünelim. Sayıları kullanarak ürün durumlarına ulaşabilmek için önerdiğimiz yapı aşağıda verilmiştir.
 
     public class EnumGetParameters
     {
