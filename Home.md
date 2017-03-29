@@ -84,7 +84,7 @@ Veritabanımızda, "Durum" "enum"ındaki cümleler yerine bu cümleleri ifade ed
             }
     }
 
-Yukarıda oluşturduğumuz metodu aşağıdaki gibi çağırırız. Çağırdığımız "enum"daki tüm veriler durumlar değişkenine doldurulur. Veritabanımızdan çektiğimiz her ürün için sayı halindeki UrunDurumu değişkenin içine "enum"ımızdaki cümleler atanır.
+Yukarıda oluşturduğumuz metodu aşağıdaki gibi çağırırız. Çağırdığımız "enum"daki tüm veriler durumlar değişkenine doldurulur. Veritabanından çekilen her ürün için sayı halindeki UrunDurumu değişkenine "enum"ımızdaki cümleler atanır.
 
     var durumlar = enumGetParameters.GetEnumFormattedNames<X.Data.XDatabase.Durum>();
 
@@ -100,7 +100,7 @@ Yukarıda oluşturduğumuz metodu aşağıdaki gibi çağırırız. Çağırdı�
 
 şeklinde atanır.
 
-Bahsettiğimiz metot olmasaydı aynı işi yapabilmek için aşağıdaki "if" kontrollerini yazmak zorunda kalacaktık.
+Bahsettiğimiz metot olmasaydı aynı işi yapabilmek için aşağıdaki "if" kontrollerini yazmamız gerekecekti.
 
     foreach (var item in urunler)
     {
@@ -128,6 +128,6 @@ Bahsettiğimiz metot olmasaydı aynı işi yapabilmek için aşağıdaki "if" ko
         {
             item.UrunDurumu = "Bilinmiyor."
         }
-   }
+    }
 
-Koddan da anlaşılacağı gibi yüksek miktardaki farklı değer için yüzlerce defa "if" kontrolü yazmak zorunda kalacaktık. Veritabanından gelen yüksek miktardaki veriyi de düşünürsek önerdiğimiz metot bizi ağır bir yükten kurtarmaktadır.
+Kod parçasından da anlaşılacağı gibi yüksek miktarda farklı değer için yüzlerce defa "if" kontrolü yazmak zorunda kalacaktık. Veritabanından gelen yüksek miktardaki veriyi de düşünürsek önerdiğimiz metot bizi ağır bir yükten kurtarmaktadır.
