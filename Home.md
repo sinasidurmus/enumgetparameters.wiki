@@ -1,5 +1,5 @@
 # C# Dilinde Enumaration (Enum) Yapıları Kullanarak Kod Yükünden Kurtulma
-
+![d](https://www.google.com.tr/search?q=numaraland%C4%B1rma&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi1oKf41P3SAhUI3SwKHcfqCzoQ_AUIBigB&biw=1920&bih=974#imgrc=C5b70RYcTzKoaM:)
 Enumaration ya da Enum, yazılımda kullanılacak değişkenlerin alabileceği değerlerin her zaman aynı olduğu durumlarda kullanılır. Yazılan kodun daha okunaklı ve düzenli olmasını sağlar. En genel haliyle "enum" yapısı aşağıdaki gibi ifade edilir:
 
 
